@@ -1,0 +1,21 @@
+MINHA DIETA — pacote para publicar como site instalável (PWA)
+
+1. Crie um repositório público no GitHub chamado minha-dieta.
+2. Envie TODOS os arquivos desta pasta para a raiz do repositório:
+   index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png.
+3. No repositório, abra Settings > Pages.
+4. Em Build and deployment, escolha Deploy from a branch.
+5. Selecione Branch: main e Folder: /(root), depois Save.
+6. Aguarde a publicação e abra o endereço mostrado em Settings > Pages.
+
+No iPhone:
+1. Abra o endereço publicado no Safari.
+2. Toque em Compartilhar.
+3. Escolha Adicionar à Tela de Início.
+4. Deixe o nome Minha Dieta e toque em Adicionar.
+
+Observações:
+- GitHub Pages publica o conteúdo na internet. Não coloque dados pessoais sensíveis no site/repositório.
+- O registro de refeições e lista de compras fica no armazenamento local do navegador daquele aparelho.
+- O registro do peso ainda não foi incluído nesta versão PWA.
+- A meta de 2.000 kcal é provisória; valide o plano com nutricionista.
